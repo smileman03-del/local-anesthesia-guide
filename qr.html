@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QR 안내문 | 천안본정형외과</title>
+<style>
+@page{size:A4;margin:8mm}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;text-align:center;color:#222;word-break:keep-all;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+main{max-width:680px;margin:12px auto;padding:24px 16px;border:5px solid #e8a317}
+h1{font-size:clamp(28px,8vw,52px)}
+.sub{font-size:20px}
+.logo{width:min(340px,80%);margin:22px auto 8px;display:block}
+#qr{width:min(360px,90%);margin:0 auto;padding:16px}
+#qr img,#qr canvas{max-width:100%;height:auto;margin:0 auto}
+a{color:#1558d6;text-decoration:none;font-size:15px}
+.one{font-size:26px;font-weight:700;margin:8px 0}
+.two{display:block;background:#fee500;color:#191600;font-size:19px;font-weight:700;padding:16px;border-radius:14px;margin:8px 0}
+.tel{font-size:22px;font-weight:700;margin-top:16px}
+button{font-size:18px;padding:12px 28px;margin:8px auto 24px;display:block;cursor:pointer}
+@media print{button{display:none}main{margin:0 auto}}
+</style>
+</head>
+<body>
+<main>
+<h1>국소마취 수술 안내</h1>
+<p class="sub">휴대폰 카메라로 QR을 비춰 주세요</p>
+<img class="logo" src="https://cabone.cafe24builder.com/uploads/nlogo11.png" alt="천안본정형외과">
+<div id="qr"></div>
+<a href="https://smileman03-del.github.io/local-anesthesia-guide/">smileman03-del.github.io/local-anesthesia-guide</a>
+<p class="one">① 수술 안내 영상 보기</p>
+<a class="two" href="https://pf.kakao.com/_xiivJX/friend">② 영상 아래 노란 버튼으로 채널 친구 추가</a>
+<p class="tel">문의 041-575-6000</p>
+</main>
+<button onclick="window.print()">인쇄 / PDF 저장</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>new QRCode(document.getElementById("qr"),{text:"https://smileman03-del.github.io/local-anesthesia-guide/",width:720,height:720,correctLevel:QRCode.CorrectLevel.M});</script>
+</body>
+</html>
